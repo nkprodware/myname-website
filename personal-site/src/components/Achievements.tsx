@@ -1,23 +1,25 @@
-'use client';
+"use client";
 
-import { motion } from 'framer-motion';
-import { useInView } from 'framer-motion';
-import { useRef } from 'react';
-import { TrendingUp, Users, Code, Award, Zap, Globe } from 'lucide-react';
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef } from "react";
+import { TrendingUp, Users, Code, Award, Zap, Globe } from "lucide-react";
 
 const achievements = [
   {
     icon: TrendingUp,
     number: "10+",
     label: "Years of Experience",
-    description: "Progressive growth in front-end development and technical leadership",
+    description:
+      "Progressive growth in front-end development and technical leadership",
     color: "from-sky-500 to-cyan-500",
   },
   {
     icon: Users,
     number: "50+",
     label: "Projects Delivered",
-    description: "Enterprise applications for fintech, media, and government sectors",
+    description:
+      "Enterprise applications for fintech, media, and government sectors",
     color: "from-purple-500 to-pink-500",
   },
   {
@@ -31,21 +33,24 @@ const achievements = [
     icon: Award,
     number: "3",
     label: "Advanced Degrees",
-    description: "MS in Cybersecurity, MBA, and BS in Electronics & Communications",
+    description:
+      "MS in Cybersecurity, MBA, and BS in Electronics & Communications",
     color: "from-orange-500 to-red-500",
   },
   {
     icon: Zap,
     number: "100%",
     label: "WCAG Compliance",
-    description: "Ensured accessibility standards across all enterprise applications",
+    description:
+      "Ensured accessibility standards across all enterprise applications",
     color: "from-yellow-500 to-amber-500",
   },
   {
     icon: Globe,
     number: "5+",
     label: "Fortune 500 Clients",
-    description: "Delivered solutions for Charles Schwab, Verizon, CBC, and more",
+    description:
+      "Delivered solutions for Charles Schwab, Verizon, CBC, and more",
     color: "from-indigo-500 to-blue-500",
   },
 ];
@@ -66,7 +71,11 @@ export default function Achievements() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="achievements" className="section-padding bg-gray-50 dark:bg-gray-900/50" ref={ref}>
+    <section
+      id="achievements"
+      className="section-padding bg-gray-50 dark:bg-gray-900/50"
+      ref={ref}
+    >
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
@@ -78,7 +87,8 @@ export default function Achievements() {
             Key <span className="gradient-text">Achievements</span>
           </h2>
           <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            Numbers that reflect my commitment to excellence and continuous growth
+            Numbers that reflect my commitment to excellence and continuous
+            growth
           </p>
         </motion.div>
 
@@ -93,13 +103,19 @@ export default function Achievements() {
               whileHover={{ scale: 1.05, y: -5 }}
               className="bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all"
             >
-              <div className={`w-14 h-14 rounded-xl bg-gradient-to-r ${achievement.color} flex items-center justify-center mb-4`}>
+              <div
+                className={`w-14 h-14 rounded-xl bg-gradient-to-r ${achievement.color} flex items-center justify-center mb-4`}
+              >
                 <achievement.icon className="text-white" size={28} />
               </div>
-              <h3 className={`text-4xl font-bold bg-gradient-to-r ${achievement.color} bg-clip-text text-transparent mb-2`}>
+              <h3
+                className={`text-4xl font-bold bg-gradient-to-r ${achievement.color} bg-clip-text text-transparent mb-2`}
+              >
                 {achievement.number}
               </h3>
-              <h4 className="text-lg font-semibold mb-2">{achievement.label}</h4>
+              <h4 className="text-lg font-semibold mb-2">
+                {achievement.label}
+              </h4>
               <p className="text-gray-600 dark:text-gray-400 text-sm">
                 {achievement.description}
               </p>

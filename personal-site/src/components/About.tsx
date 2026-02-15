@@ -1,16 +1,20 @@
-'use client';
+"use client";
 
-import { motion } from 'framer-motion';
-import { useInView } from 'framer-motion';
-import { useRef } from 'react';
-import { GraduationCap, Award } from 'lucide-react';
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef } from "react";
+import { GraduationCap, Award } from "lucide-react";
 
 export default function About() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="about" className="section-padding bg-gray-50 dark:bg-gray-900/50" ref={ref}>
+    <section
+      id="about"
+      className="section-padding bg-gray-50 dark:bg-gray-900/50"
+      ref={ref}
+    >
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
@@ -22,7 +26,8 @@ export default function About() {
             About <span className="gradient-text">Me</span>
           </h2>
           <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            A passionate technologist dedicated to crafting exceptional digital experiences
+            A passionate technologist dedicated to crafting exceptional digital
+            experiences
           </p>
         </motion.div>
 
@@ -42,22 +47,37 @@ export default function About() {
             </h3>
             <div className="space-y-4 text-gray-600 dark:text-gray-400 leading-relaxed">
               <p>
-                I&apos;m a <strong className="text-sky-500">Senior Front-End Developer and Tech Lead</strong> with over 
-                a decade of progressive experience across the complete software development lifecycle. I specialize 
-                in architecting and developing scalable, accessible, and high-performance web applications using 
-                <strong className="text-sky-500"> React.js, Next.js, TypeScript</strong>, and modern front-end technologies.
+                <strong className="text-sky-500">
+                  Senior Front-End Developer and Tech Lead
+                </strong>{" "}
+                with over a decade of progressive experience across the complete
+                software development lifecycle. I specialize in architecting and
+                developing scalable, accessible, and high-performance web
+                applications using
+                <strong className="text-sky-500">
+                  {" "}
+                  React.js, Next.js, TypeScript
+                </strong>
+                , and modern front-end technologies.
               </p>
               <p>
-                Throughout my career, I&apos;ve had the privilege of contributing to major organizations including 
-                <strong className="text-sky-500"> Charles Schwab, CBC/Radio-Canada, Verizon, and Equitable Life Canada</strong>. 
-                I&apos;m passionate about leading teams, mentoring developers, and championing best practices in 
-                accessibility (WCAG), performance optimization, and CI/CD workflows.
+                Throughout my career, I&apos;ve had the privilege of
+                contributing to major organizations including
+                <strong className="text-sky-500">
+                  {" "}
+                  Charles Schwab, CBC/Radio-Canada, Verizon, and Equitable Life
+                  Canada
+                </strong>
+                . I&apos;m passionate about leading teams, mentoring developers,
+                and championing best practices in accessibility (WCAG),
+                performance optimization, and CI/CD workflows.
               </p>
               <p>
-                My approach combines technical excellence with strong communication skills, enabling me to 
-                effectively translate business requirements into elegant, maintainable solutions. I stay 
-                current with industry trends and am particularly focused on leveraging AI tools to enhance 
-                development productivity.
+                My approach combines technical excellence with strong
+                communication skills, enabling me to effectively translate
+                business requirements into elegant, maintainable solutions. I
+                stay current with industry trends and am particularly focused on
+                leveraging AI tools to enhance development productivity.
               </p>
             </div>
           </motion.div>
@@ -78,19 +98,31 @@ export default function About() {
               </h3>
               <div className="space-y-6">
                 <div className="border-l-4 border-sky-500 pl-4">
-                  <h4 className="font-bold text-lg">Master&apos;s in Computer & Information Systems Security</h4>
+                  <h4 className="font-bold text-lg">
+                    Master&apos;s in Computer & Information Systems Security
+                  </h4>
                   <p className="text-sky-500">University of the Cumberlands</p>
                   <p className="text-gray-500 text-sm">Kentucky, USA • 2018</p>
                 </div>
                 <div className="border-l-4 border-cyan-500 pl-4">
-                  <h4 className="font-bold text-lg">Master of Business Administration (MBA)</h4>
+                  <h4 className="font-bold text-lg">
+                    Master of Business Administration (MBA)
+                  </h4>
                   <p className="text-cyan-500">Anglia Ruskin University</p>
-                  <p className="text-gray-500 text-sm">Business Management & International Law</p>
+                  <p className="text-gray-500 text-sm">
+                    Business Management & International Law
+                  </p>
                 </div>
                 <div className="border-l-4 border-purple-500 pl-4">
-                  <h4 className="font-bold text-lg">Bachelor&apos;s in Electronics & Communications</h4>
-                  <p className="text-purple-500">Jawaharlal Nehru Technological University</p>
-                  <p className="text-gray-500 text-sm">Hyderabad, India • 2012</p>
+                  <h4 className="font-bold text-lg">
+                    Bachelor&apos;s in Electronics & Communications
+                  </h4>
+                  <p className="text-purple-500">
+                    Jawaharlal Nehru Technological University
+                  </p>
+                  <p className="text-gray-500 text-sm">
+                    Hyderabad, India • 2012
+                  </p>
                 </div>
               </div>
             </div>

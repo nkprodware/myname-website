@@ -1,26 +1,30 @@
-'use client';
+"use client";
 
-import { motion } from 'framer-motion';
-import { Heart, ArrowUp, Linkedin, Github, Mail } from 'lucide-react';
+import { motion } from "framer-motion";
+import { Heart, ArrowUp, Linkedin, Github, Mail } from "lucide-react";
 
 const footerLinks = [
-  { name: 'About', href: '#about' },
-  { name: 'Experience', href: '#experience' },
-  { name: 'Achievements', href: '#achievements' },
-  { name: 'Skills', href: '#skills' },
-  { name: 'Resume', href: '#resume' },
-  { name: 'Contact', href: '#contact' },
+  { name: "About", href: "#about" },
+  { name: "Experience", href: "#experience" },
+  { name: "Achievements", href: "#achievements" },
+  { name: "Skills", href: "#skills" },
+  { name: "Resume", href: "#resume" },
+  { name: "Contact", href: "#contact" },
 ];
 
 const socialLinks = [
-  { icon: Linkedin, href: 'https://linkedin.com/in/nasarkhan', label: 'LinkedIn' },
-  { icon: Github, href: 'https://github.com/nasarkhan', label: 'GitHub' },
-  { icon: Mail, href: 'mailto:nasarkhans@gmail.com', label: 'Email' },
+  {
+    icon: Linkedin,
+    href: "https://linkedin.com/in/nasarkhan",
+    label: "LinkedIn",
+  },
+  { icon: Github, href: "https://github.com/nasarkhan", label: "GitHub" },
+  { icon: Mail, href: "mailto:nasarkhans@gmail.com", label: "Email" },
 ];
 
 export default function Footer() {
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
@@ -39,12 +43,16 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           {/* Brand */}
           <div>
-            <a href="#" className="text-3xl font-bold gradient-text inline-block mb-4">
+            <a
+              href="#"
+              className="text-3xl font-bold gradient-text inline-block mb-4"
+            >
               NK
             </a>
             <p className="text-gray-400 mb-6">
-              Senior Front-End Developer & Tech Lead with 10+ years of experience building 
-              scalable web applications for enterprise organizations.
+              Senior Front-End Developer & Tech Lead with 10+ years of
+              experience building scalable web applications for enterprise
+              organizations.
             </p>
             <div className="flex gap-4">
               {socialLinks.map((social, index) => (
@@ -85,7 +93,10 @@ export default function Footer() {
             <h3 className="text-lg font-semibold mb-4">Get In Touch</h3>
             <ul className="space-y-3 text-gray-400">
               <li>
-                <a href="mailto:nasarkhans@gmail.com" className="hover:text-sky-400 transition-colors">
+                <a
+                  href="mailto:nasarkhans@gmail.com"
+                  className="hover:text-sky-400 transition-colors"
+                >
                   nasarkhans@gmail.com
                 </a>
               </li>
@@ -104,8 +115,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-gray-400 text-sm flex items-center gap-1">
-            © {new Date().getFullYear()} Nasar Khan. Made with{' '}
-            <Heart size={16} className="text-red-500" fill="currentColor" /> using Next.js & Tailwind CSS
+            © {new Date().getFullYear()} Nasar Khan.
           </p>
           <p className="text-gray-500 text-sm">
             Designed & Developed by Nasar Khan
